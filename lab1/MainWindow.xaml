@@ -1,0 +1,47 @@
+﻿<Window x:Class="lab1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab1"
+        mc:Ignorable="d"
+        Title="Обработка данных работника" Height="350" Width="400">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Заголовок -->
+        <Label Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2" Content="Данные работника" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,-12,10"/>
+
+        <!-- Поле ввода: Фамилия -->
+        <Label Grid.Row="1" Grid.Column="0" Content="Фамилия работника:"/>
+        <TextBox x:Name="TextBoxSurname" Grid.Row="1" Grid.Column="1" Margin="5" PreviewTextInput="TextBoxSurname_PreviewTextInput"/>
+
+        <!-- Поле ввода: Должность -->
+        <Label Grid.Row="2" Grid.Column="0" Content="Должность работника:"/>
+        <TextBox x:Name="TextBoxPosition" Grid.Row="2" Grid.Column="1" Margin="5"/>
+
+        <!-- Поле ввода: Оклад -->
+        <Label Grid.Row="3" Grid.Column="0" Content="Оклад в руб:"/>
+        <TextBox x:Name="TextBoxSalary" Grid.Row="3" Grid.Column="1" Margin="5" PreviewTextInput="TextBoxSalary_PreviewTextInput" PreviewKeyDown="TextBoxSalary_PreviewKeyDown"/>
+
+        <!-- Кнопки выполнения методов -->
+        <Button x:Name="ButtonMethod1" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Content="Увеличить оклад на 15%" Margin="5" Click="ButtonMethod1_Click"/>
+        <Button x:Name="ButtonMethod2" Grid.Row="5" Grid.Column="0" Grid.ColumnSpan="2" Content="Проверить фамилию начинающуюся на 'Иван' и назначить на должность инженера." Margin="5" Click="ButtonMethod2_Click"/>
+
+        <!-- Текстовый блок для вывода информации -->
+        <TextBlock x:Name="TextBlockResult" Grid.Row="6" Grid.Column="0" Grid.ColumnSpan="2" Margin="5" TextWrapping="Wrap"/>
+
+    </Grid>
+</Window>
