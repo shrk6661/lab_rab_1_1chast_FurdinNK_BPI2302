@@ -3,7 +3,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 
-namespace lab1
+namespace lab_rab_1_1chast_FurdinNK_BPI2302
 {
     public partial class MainWindow : Window
     {

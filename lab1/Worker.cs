@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace lab1
+namespace lab_rab_1_1chast_FurdinNK_BPI2302
 {
     /// <summary>
     /// Класс, представляющий работника.
